@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Floricultura Encanto - Flores Frescas e Buquês Artesanais</title>
+    <style></style>
+    <link rel="stylesheet" href="style.css">
+    <style>
+        /* Estilos básicos para o exemplo */
+        body { font-family: Arial, sans-serif; margin: 0; padding: 0; background-color: #f4f4f4; }
+        header { background-color: #e57373; color: white; padding: 20px 0; text-align: center; }
+        nav { background-color: #c0392b; padding: 10px 0; }
+        nav ul { list-style: none; padding: 0; margin: 0; text-align: center; }
+        nav ul li { display: inline; margin: 0 15px; }
+        nav ul li a { color: white; text-decoration: none; font-weight: bold; }
+        .container { width: 80%; margin: auto; overflow: hidden; padding: 20px 0; }
+        .hero { background: url('placeholder-flores.jpg') no-repeat center center/cover; color: white; text-align: center; padding: 100px 20px; margin-bottom: 30px; }
+        .hero h1 { font-size: 3em; margin-top: 0; }
+        .produtos { display: flex; flex-wrap: wrap; justify-content: space-around; }
+        .produto-card { background: white; padding: 20px; margin-bottom: 20px; width: 30%; box-shadow: 0 2px 5px rgba(0,0,0,0.1); text-align: center; }
+        .produto-card img { width: 100%; height: auto; margin-bottom: 10px; }
+        .produto-card button { background-color: #27ae60; color: white; border: none; padding: 10px 20px; cursor: pointer; border-radius: 5px; }
+        footer { background-color: #333; color: white; text-align: center; padding: 10px 0; margin-top: 30px; }
+
+        /* Ajustes de responsividade simples (exemplo) */
+        @media (max-width: 768px) {
+            .produto-card { width: 45%; }
+            .hero { padding: 50px 20px; }
+        }
+        @media (max-width: 480px) {
+            .produto-card { width: 100%; }
+            nav ul li { display: block; margin: 5px 0; }
+        }
+    </style>
+</head>
+<body>
+
+    <header>
+        <h1>🌹 Floricultura Encanto</h1>
+        <p>Seu jardim de felicidade!</p>
+    </header>
+
+    <nav>
+        <ul>
+            <li><a href="#inicio">Início</a></li>
+            <li><a href="#buques">Buquês</a></li>
+            <li><a href="#arranjos">Arranjos</a></li>
+            <li><a href="#contato">Contato</a></li>
+        </ul>
+    </nav>
+
+    <div class="hero" id="inicio">
+        <h1>Flores Frescas para Todas as Ocasiões</h1>
+        <p>Compre online e receba a beleza no conforto da sua casa.</p>
+        <button style="background-color: #f1c40f; padding: 15px 30px; border: none; color: #333; font-weight: bold; border-radius: 5px; cursor: pointer;">VER NOSSOS PRODUTOS</button>
+    </div>
+
+    <div class="container">
+        <h2>💐 Nossos Produtos em Destaque</h2>
+        <section class="produtos">
+            
+            <div class="produto-card">
+                <img src="https://via.placeholder.com/300x200?text=Buque+de+Rosas" alt="Buquê de Rosas Vermelhas">
+                <h3>Buquê Clássico de Rosas</h3>
+                <p>O presente perfeito para expressar amor.</p>
+                <p><strong>R$ 89,90</strong></p>
+                <button>Adicionar ao Carrinho</button>
+            </div>
+
+            <div class="produto-card">
+                <img src="https://via.placeholder.com/300x200?text=Arranjo+Misto" alt="Arranjo de Flores Mistas">
+                <h3>Arranjo Flores do Campo</h3>
+                <p>Mistura vibrante e alegre de flores da estação.</p>
+                <p><strong>R$ 65,00</strong></p>
+                <button>Adicionar ao Carrinho</button>
+            </div>
+            
+            <div class="produto-card">
+                <img src="https://via.placeholder.com/300x200?text=Orquidea" alt="Orquídea Phalaenopsis">
+                <h3>Orquídea Phalaenopsis</h3>
+                <p>Elegância e sofisticação para decorar o ambiente.</p>
+                <p><strong>R$ 120,00</strong></p>
+                <button>Adicionar ao Carrinho</button>
+            </div>
+
+        </section>
+        
+        <section id="contato" style="margin-top: 50px; text-align: center;">
+            <h2>Entre em Contato</h2>
+            <p>Faça sua encomenda por telefone ou e-mail.</p>
+            <p>Telefone: (99) 9999-9999 | Email: contato@floriculturaencanto.com.br</p>
+        </section>
+    </div>
+
+    <footer>
+        <p>&copy; 2024 Floricultura Encanto. Todos os direitos reservados.</p>
+    </footer>
+
+</body>
+</html>

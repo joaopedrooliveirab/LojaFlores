@@ -1,0 +1,276 @@
+/*
+  ==============================
+  Estilos Globais e Reset Básico
+  ==============================
+*/
+* {
+    /* Define o modelo de caixa para facilitar o layout */
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Arial', 'Helvetica', sans-serif;
+    margin: 0;
+    padding: 0;
+    background-color: #F8F4F0; /* Fundo suave, quase branco */
+    color: #333; /* Cor de texto padrão */
+    line-height: 1.6;
+}
+
+.container {
+    width: 90%;
+    max-width: 1200px;
+    margin: 0 auto;
+    overflow: hidden;
+}
+
+/*
+  ==============================
+  Cabeçalho e Navegação
+  ==============================
+*/
+
+header {
+    background-color: #A34E78; /* Roxo/Malva elegante para o cabeçalho */
+    color: white;
+    padding: 20px 0;
+    text-align: center;
+    border-bottom: 5px solid #F5B0C4; /* Linha rosa para delicadeza */
+}
+
+header h1 {
+    font-size: 2.5em;
+    margin: 0;
+    letter-spacing: 2px;
+}
+
+header p {
+    margin: 5px 0 0;
+    font-style: italic;
+    opacity: 0.9;
+}
+
+nav {
+    background-color: #791A42; /* Tom mais escuro para a navegação */
+    box-shadow: 0 2px 5px rgba(0, 0, 0, 0.2);
+}
+
+nav ul {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+    text-align: center;
+}
+
+nav ul li {
+    display: inline-block;
+    margin: 0;
+}
+
+nav ul li a {
+    color: white;
+    text-decoration: none;
+    font-weight: bold;
+    padding: 15px 25px;
+    display: block;
+    transition: background-color 0.3s;
+}
+
+nav ul li a:hover {
+    background-color: #A34E78; /* Muda a cor ao passar o mouse */
+}
+
+/*
+  ==============================
+  Seção de Destaque (Hero)
+  ==============================
+*/
+.hero {
+    /* Mantenha o background do HTML, mas refine a sobreposição */
+    color: white;
+    text-shadow: 1px 1px 3px rgba(0, 0, 0, 0.6); /* Sombra para o texto se destacar */
+    padding: 150px 20px;
+    margin-bottom: 40px;
+    /* Para simular a imagem, você pode usar uma cor de fundo ou um gradiente até a imagem real ser adicionada */
+    background-color: #6C8E75; /* Verde suave de placeholder */
+    background-size: cover;
+    background-position: center;
+}
+
+.hero h1 {
+    font-size: 3.5em;
+    margin-bottom: 15px;
+}
+
+.hero p {
+    font-size: 1.2em;
+    margin-bottom: 30px;
+}
+
+.hero button {
+    background-color: #F5B0C4; /* Botão Rosa Suave */
+    color: #333;
+    font-weight: bold;
+    border: none;
+    padding: 15px 35px;
+    cursor: pointer;
+    border-radius: 30px; /* Borda arredondada */
+    font-size: 1.1em;
+    transition: background-color 0.3s, transform 0.1s;
+}
+
+.hero button:hover {
+    background-color: #E29BB7;
+    transform: translateY(-2px);
+}
+
+/*
+  ==============================
+  Seção de Produtos
+  ==============================
+*/
+
+h2 {
+    text-align: center;
+    color: #A34E78;
+    margin-bottom: 30px;
+    font-size: 2em;
+    border-bottom: 2px solid #F5B0C4;
+    display: inline-block;
+    padding-bottom: 5px;
+}
+
+.produtos {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between; /* Melhor espaçamento */
+    padding: 20px 0;
+}
+
+.produto-card {
+    background: white;
+    padding: 20px;
+    margin-bottom: 20px;
+    width: 31%; /* Ajustado para 3 colunas com espaço */
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+    text-align: center;
+    border-radius: 10px;
+    transition: transform 0.3s, box-shadow 0.3s;
+}
+
+.produto-card:hover {
+    transform: translateY(-5px); /* Efeito de elevação */
+    box-shadow: 0 8px 16px rgba(0, 0, 0, 0.2);
+}
+
+.produto-card img {
+    width: 100%;
+    height: auto;
+    max-height: 200px;
+    object-fit: cover;
+    margin-bottom: 15px;
+    border-radius: 8px;
+}
+
+.produto-card h3 {
+    color: #791A42;
+    margin-top: 0;
+}
+
+.produto-card p {
+    color: #666;
+    margin: 5px 0;
+}
+
+.produto-card strong {
+    color: #27ae60; /* Verde vibrante para o preço */
+    font-size: 1.3em;
+    display: block;
+    margin: 10px 0;
+}
+
+.produto-card button {
+    background-color: #27ae60;
+    color: white;
+    border: none;
+    padding: 12px 25px;
+    cursor: pointer;
+    border-radius: 5px;
+    font-weight: bold;
+    transition: background-color 0.3s;
+}
+
+.produto-card button:hover {
+    background-color: #1e8449;
+}
+
+/*
+  ==============================
+  Seção de Contato
+  ==============================
+*/
+
+#contato {
+    background-color: #EFEFEF;
+    padding: 40px 20px;
+    border-radius: 10px;
+    margin: 40px 0;
+}
+
+#contato h2 {
+    border-bottom: none;
+}
+
+
+/*
+  ==============================
+  Rodapé (Footer)
+  ==============================
+*/
+
+footer {
+    background-color: #333;
+    color: #bbb;
+    text-align: center;
+    padding: 15px 0;
+    font-size: 0.9em;
+}
+
+/*
+  ==============================
+  Responsividade (Media Queries)
+  ==============================
+*/
+
+/* Para tablets e telas médias */
+@media (max-width: 992px) {
+    .container {
+        width: 95%;
+    }
+    .produto-card {
+        width: 48%; /* Duas colunas */
+    }
+}
+
+/* Para celulares e telas pequenas */
+@media (max-width: 576px) {
+    header h1 {
+        font-size: 2em;
+    }
+    nav ul li a {
+        padding: 10px 15px;
+        font-size: 0.9em;
+    }
+    .hero {
+        padding: 80px 10px;
+    }
+    .hero h1 {
+        font-size: 2.5em;
+    }
+    .produtos {
+        justify-content: center;
+    }
+    .produto-card {
+        width: 90%; /* Uma coluna */
+    }
+}
